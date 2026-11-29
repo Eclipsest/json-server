@@ -29,6 +29,12 @@
       "precio": 2350000,
       "stock": 20,
       "id": "26eT1ci2BdI"
+    },
+    {
+      "nombre": "Laptop Pro 14",
+      "precio": 2500000,
+      "stock": 15,
+      "id": "MTLYDMBqjvc"
     }
   ],
   "usuarios": [
@@ -49,6 +55,12 @@
       "correo": "Claudio.Lopez@example.com",
       "edad": 21,
       "id": "RNrQdviz1H4"
+    },
+    {
+      "nombre": "Claudio Lopez",
+      "correo": "Claudio.Lopez@example.com",
+      "edad": 21,
+      "id": "C_yfszyTTkU"
     }
   ],
   "companias": [
@@ -69,6 +81,12 @@
       "sector": "Eventos",
       "ciudad": "Medellín",
       "id": "5b_3UD8g0Ss"
+    },
+    {
+      "nombre": "Atlas S.A.S.",
+      "sector": "Eventos",
+      "ciudad": "Medellín",
+      "id": "AT_MhlKtrMk"
     }
   ],
   "empleados": [
@@ -89,6 +107,12 @@
       "cargo": "Desarrollador Backend y Frontend",
       "salario": 7100000,
       "id": "eiDUhYrwdNI"
+    },
+    {
+      "nombre": "Ronaldo de Jesus",
+      "cargo": "Desarrollador Frontend",
+      "salario": 7000000,
+      "id": "018JcFmOPlQ"
     }
   ],
   "clientes": [
@@ -109,6 +133,12 @@
       "telefono": "322626767",
       "direccion": "Calle 22 # 45-39, Medellín",
       "id": "Z85B9R9YKd4"
+    },
+    {
+      "nombre": "Arley Restrepo",
+      "telefono": "310426700",
+      "direccion": "Calle 11 # 43-20, Medellín",
+      "id": "31GJf-dAfCg"
     }
   ],
   "proveedores": [
@@ -123,6 +153,12 @@
       "nombre": "Insumos del Norte",
       "contacto": "ventas@insumosnorte.co",
       "ciudad": "Barranquilla"
+    },
+    {
+      "nombre": "Cerveza Pilsen",
+      "contacto": "cervezapilsen.co",
+      "ciudad": "Medellín",
+      "id": "lybOQFsOkLk"
     }
   ],
   "libros": [
@@ -137,6 +173,12 @@
       "titulo": "La vorágine",
       "autor": "José Eustasio Rivera",
       "anio": 1924
+    },
+    {
+      "titulo": "Satanas",
+      "autor": "Mario Mendoza",
+      "anio": 2000,
+      "id": "NFBaF9KSn5o"
     }
   ],
   "cursos": [
@@ -151,6 +193,12 @@
       "nombre": "Bases de datos con SQL",
       "duracion": "30 horas",
       "nivel": "Intermedio"
+    },
+    {
+      "nombre": "Introducción a Json-server",
+      "duracion": "20 horas",
+      "nivel": "Básico",
+      "id": "XskqBg1ckuM"
     }
   ],
   "vehiculos": [
@@ -165,6 +213,12 @@
       "marca": "Mazda",
       "modelo": "CX-30 2025",
       "placa": "XYZ789"
+    },
+    {
+      "marca": "Renault",
+      "modelo": "Logan 2026",
+      "placa": "LOR911",
+      "id": "cRwBJ8EIdxU"
     }
   ],
   "pedidos": [
@@ -179,6 +233,12 @@
       "descripcion": "Pedido de 10 mouse",
       "total": 800000,
       "estado": "enviado"
+    },
+    {
+      "descripcion": "Pedido de 10 teclados",
+      "total": 1000000,
+      "estado": "pendiente",
+      "id": "6fQcYvWi4x0"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
